@@ -1,6 +1,7 @@
 # Final Project Design Log
-**Author:** <UisteanAnderson> · **P2 code used:** <instructor_reference> · **P3 code used:** <instructor_reference>
-**Tools used:** <AI assistants / other tools, and what you used them for>
+**Author:** UisteanAnderson · **P2 code used:** instructor_reference · **P3 code used:** instructor_reference
+**Tools used:** I used the instructor's reference implementations for P2 and P3 (configured with -DUSE_P2_REFERENCE=ON -DUSE_P3_REFERENCE=ON). I used Claude to check my search algorithms and walk me through graph navigation, I also used gemini to help with using the terminal.
+
 
 <!-- 700–1,000 words. An argument, not a diary: say what you decided, what
      you rejected, and what evidence backs it up. Paste the numbers your
